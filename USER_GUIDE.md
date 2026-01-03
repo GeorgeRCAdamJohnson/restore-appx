@@ -50,8 +50,8 @@ $PSVersionTable.PSVersion
 
 ### Method 2: Git Clone
 ```powershell
-# Replace with your GitLab repo URL
-git clone <your-repo-url>
+# GitHub repo
+git clone https://github.com/GeorgeRCAdamJohnson/restore-appx.git
 cd Restore-AppX\src
 ```
 
