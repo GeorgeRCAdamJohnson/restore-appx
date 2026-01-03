@@ -1,0 +1,28 @@
+# Restore-AppX
+
+# Logs / transient output
+*.log
+*.tmp
+*.bak
+
+# Restore-AppX runtime logs
+/Restore-AppX.log
+
+# Temp artifacts
+**/Temp/
+
+# Windows / editor
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# This repo sometimes uses notebooks for scratch work
+scripts/noop.ipynb
+
+# PowerShell module build artifacts (if ever added)
+*.psd1.bak
