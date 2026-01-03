@@ -92,6 +92,7 @@ schtasks /Delete /TN "%TASK_NAME%" /F >nul 2>&1
 
 echo.
 echo Done. Check the log folder:
-echo   C:\Users\Biges\AppData\Local\Temp\Restore-AppX
+echo   %TEMP%\Restore-AppX
+echo   C:\Windows\Temp\Restore-AppX
 if not defined NO_PAUSE pause
 exit /b 0

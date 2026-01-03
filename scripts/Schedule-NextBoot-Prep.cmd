@@ -49,7 +49,8 @@ if not %ERRORLEVEL%==0 (
 echo [SUCCESS] Scheduled task created.
 echo         It will run once on next normal boot and delete itself.
 echo         After reboot, check the log folder:
-echo           C:\Users\Biges\AppData\Local\Temp\Restore-AppX
+echo           %TEMP%\Restore-AppX
+echo           C:\Windows\Temp\Restore-AppX
 exit /b 0
 
 :USE_RUNONCE
